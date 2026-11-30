@@ -1,6 +1,6 @@
-<h1 align="center">GDD</h1>
+<h1 align="center">Zombie Invasion</h1>
 
-<h2 align="center">A. Zombie Invasion</h2>
+<h2 align="center">A. Description</h2>
 <b>Inspiration:</b> <a href="https://en.wikipedia.org/wiki/Space_Invaders" target="_blank">Space Invaders (1978)</a> <br>
 <b>Description:</b> The genre of the game is 80-s style 2D shooter. You control a character who must defend their city from zombies. The target audience consists of children and adults who played similar games when they were younger and will immediately understand what to do. <br>
 <b>Simplification:</b> I will save the main style and main shooting mechanics of <a href="https://en.wikipedia.org/wiki/Space_Invaders" target="_blank">Space Invaders (1978)</a>, however I will not add a second player option, so the game will be for one person only. <br>
@@ -22,7 +22,7 @@
 <h2 align="center">C. Controls</h2> <br>
 <table>
   <caption>
-    Front-end web developer course 2021
+    Controls
   </caption>
   <thead>
     <tr>
@@ -48,4 +48,45 @@
       <td>Game asks if you want to start from the beginning.</td>
     </tr>
   </tbody>
-</table>
+</table> <br>
+
+<h2 align="center">D. Game objects and mechanics</h2> <br>
+<table>
+  <caption>
+    Objects and Mechanics
+  </caption>
+  <thead>
+    <tr>
+      <th scope="col">Object</th>
+      <th scope="col">Objects's functions</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">Player</th>
+      <td>Moving right/left, shooting</td>
+    </tr>
+    <tr>
+      <th scope="row">Zombie</th>
+      <td>Moving right/left, moving closer to player, shooting</td>
+    </tr>
+    <tr>
+      <th scope="row">Bullet</th>
+      <td>Moving in the opposite direction according to where was it shot from.</td>
+    </tr>
+    <tr>
+      <th scope="row">Wall</th>
+      <td>Protecting the player, but breaking a little everytime it gets hit by a bullet.</td>
+    </tr>
+  </tbody>
+</table> <br>
+<ol>
+  <li>Player shoots a bullet / Zombie shoots a bullet.</li>
+  <li>Bullet meets zombie, zombie dies.</li>
+  <li>Bullet meets player, player dies.</li>
+  <li>Player and zombie moves right/left, zombie moves down.</li>
+  <li>Bullet meets a wall or another bullet, it explodes, but deals no damage to player or zombie.</li>
+</ol> <br>
+<b>Main mechanic:</b> Player presses "Space" button on their keyboard; Bullet appears and flies toward zombie; If it meets zombie, zombie disappears and bullet disappears; If bullet doesn't meet a zombie, bullet flies out of the screen. <br>
+
+<h2 align="center">E. Game sketch</h2> <br>
